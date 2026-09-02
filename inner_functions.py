@@ -12,15 +12,19 @@
 #     first_child()
 
 
+# -------------------------------------------------------
+
 # returning reference to inner function
-def parent(num):
-    def first_child():
-        return "Hi, I'm Ece"
+# def parent(num):
+#     def first_child():
+#         return "Hi, I'm Ece"
 
-    def second_child():
-        return "Call me Ege"
+#     def second_child():
+#         return "Call me Ege"
 
-    if num == 1:
-        return first_child
-    else:
-        return second_child
+#     if num == 1:
+#         return first_child
+#     else:
+#         return second_child
+
+#--------------------------------------------------------
